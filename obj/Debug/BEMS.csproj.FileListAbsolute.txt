@@ -1,0 +1,31 @@
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS\BEMS\bin\Debug\BEMS.exe.config
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS\BEMS\bin\Debug\BEMS.exe
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS\BEMS\bin\Debug\BEMS.pdb
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS\BEMS\obj\Debug\BEMS.csproj.AssemblyReference.cache
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS\BEMS\obj\Debug\BEMS.Properties.Resources.resources
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS\BEMS\obj\Debug\BEMS.csproj.GenerateResource.cache
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS\BEMS\obj\Debug\BEMS.csproj.CoreCompileInputs.cache
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS\BEMS\obj\Debug\BEMS.exe
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS\BEMS\obj\Debug\BEMS.pdb
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS\BEMS\obj\Debug\BEMS.Form_Login.resources
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS\BEMS\obj\Debug\BEMS.Form_Menu.resources
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS\BEMS\obj\Debug\BEMS.Form_Pegawai.resources
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS\BEMS\obj\Debug\BEMS.Form_Jabatan.resources
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS\BEMS\obj\Debug\BEMS.Form_Divisi.resources
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS\BEMS\obj\Debug\BEMS.Form_GajiPegawai.resources
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS - Copy\BEMS\bin\Debug\BEMS.exe.config
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS - Copy\BEMS\bin\Debug\BEMS.exe
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS - Copy\BEMS\bin\Debug\BEMS.pdb
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS - Copy\BEMS\obj\Debug\BEMS.csproj.AssemblyReference.cache
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS - Copy\BEMS\obj\Debug\BEMS.Form_Divisi.resources
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS - Copy\BEMS\obj\Debug\BEMS.Form_GajiPegawai.resources
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS - Copy\BEMS\obj\Debug\BEMS.Form_Jabatan.resources
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS - Copy\BEMS\obj\Debug\BEMS.Form_Login.resources
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS - Copy\BEMS\obj\Debug\BEMS.Form_Menu.resources
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS - Copy\BEMS\obj\Debug\BEMS.Form_Pegawai.resources
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS - Copy\BEMS\obj\Debug\BEMS.Properties.Resources.resources
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS - Copy\BEMS\obj\Debug\BEMS.csproj.GenerateResource.cache
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS - Copy\BEMS\obj\Debug\BEMS.csproj.CoreCompileInputs.cache
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS - Copy\BEMS\obj\Debug\BEMS.exe
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS - Copy\BEMS\obj\Debug\BEMS.pdb
+D:\isni\SEMESTER 2\Pemrograman Visual\BEMS - Copy\BEMS\obj\Debug\BEMS.Koneksi.resources
